@@ -1,23 +1,40 @@
+body {
+    color: blue;
+    background-image: linear-gradient(to right, green , #7b7b0f);
+}
+
 h1{
+    color: yellow;
+    background-color: lightblue;
 
 }
 
 h2{
+    color: #FFD700;
+    background-color: #FFFFFF;
 
 }
 
 h3{
+    color: rgb(0, 0, 255);
+    background-color: rgb(128, 128, 128);
 
 }
 
 h4{
+    background-color: rgba(0, 0, 0, 0.6);
+    color: rgba(255, 255, 255, 2);
 
 }
 
 h5{
+    color: hsl(275, 100%, 75%);
+    background-color: hsl(0, 66%, 40%);
 
 }
 
 h6{
+    background-color: hsl(210, 50%, 30%);  /* Dark blue */
+    color: hsla(0, 0%, 100%, 0.9);
 
 }
